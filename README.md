@@ -27,6 +27,11 @@ e1ddb0a9-ee26-47e4-957f-d338d6161b1b
 058aa284-c0cf-4826-beae-9df1cb411623
 <!-- BLUMECORE-YOUTUBER:__global_blume__:END -->
 
+# BlumeCore: iSilent
+<!-- BLUMECORE-YOUTUBER:EUaftnJyPGx3DdCFgnEq:START -->
+074428d5-240a-4063-9c55-fe4099f71734
+<!-- BLUMECORE-YOUTUBER:EUaftnJyPGx3DdCFgnEq:END -->
+
 # BlumeCore: Johnny Minecraft
 <!-- BLUMECORE-YOUTUBER:47bmzVjiBzezuF27FqGh:START -->
 0db843ee-3809-42ae-85ef-24cad0505721
