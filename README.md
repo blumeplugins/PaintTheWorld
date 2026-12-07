@@ -5,6 +5,7 @@ Minecraft mod access repository for PaintTheWorld
 89b95fa2-fc63-4b3f-b5c9-4c042361f286
 b9bf7d13-c8e7-4eab-a8f3-462a448ac9ce
 c273e1c6-748e-4dbe-beb4-c2ae4d3ef50e
+162563dc-bd0b-41c1-9fd8-da2d1b2f35d1
 <!-- BLUMECORE-MANAGED-START -->
 
 # BlumeCore: AdiSpot
